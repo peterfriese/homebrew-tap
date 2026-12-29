@@ -1,11 +1,11 @@
 class Lickable < Formula
   desc "Apple-native SwiftUI design, AST audit, and environment discovery CLI"
   homepage "https://github.com/peterfriese/Lickable"
-  version "1.0.0"
+  version "1.1.0"
   license "Apache-2.0"
 
   url "https://github.com/peterfriese/Lickable/releases/download/v#{version}/lickable-#{version}-macos-universal.tar.gz"
-  sha256 "b17ba54d24a0f12d032d568cfb0849e5211e39dcc0b8dfc6f6fa4d000dfe12f6"
+  sha256 "6782882d2b50b935c0b6987a105cc9c8ee347675df51e6cc2f0c9a35f883231b"
 
   depends_on :macos
 
